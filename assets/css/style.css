@@ -1,0 +1,42 @@
+body {
+    background-color: rgba(255, 255, 0, 0.801);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 0;
+    height: 95vh;
+}
+
+.sec {
+    background-color: white;
+    width: 500px;
+    height: 700px;
+    margin: auto;
+    border-radius: 15px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+}
+
+.title01Container {
+    position: absolute;
+    top: 20px;
+}
+
+.div1 {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.buttonVolts {
+    width: 250px;
+    height: 50px;
+}
+
+.buttonCurrent {
+    width: 250px;
+    height: 50px;
+}
