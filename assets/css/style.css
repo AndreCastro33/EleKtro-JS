@@ -1,5 +1,5 @@
 body {
-    background-color: rgba(255, 255, 0, 0.801);
+    background-color: rgb(206, 206, 57);
     display: flex;
     justify-content: center;
     align-items: center;
@@ -9,8 +9,8 @@ body {
 
 .sec {
     background-color: white;
-    width: 500px;
-    height: 700px;
+    width: 400px;
+    height: 600px;
     margin: auto;
     border-radius: 15px;
     display: flex;
@@ -21,7 +21,7 @@ body {
 
 .title01Container {
     position: absolute;
-    top: 20px;
+    top: 90px;
 }
 
 .div1 {
@@ -37,6 +37,11 @@ body {
 }
 
 .buttonCurrent {
+    width: 250px;
+    height: 50px;
+}
+
+.buttonResistence {
     width: 250px;
     height: 50px;
 }
