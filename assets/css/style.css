@@ -24,6 +24,10 @@ body {
     top: 90px;
 }
 
+.title01 {
+    margin: 0;
+}
+
 .div1 {
     display: flex;
     justify-content: center;
@@ -31,9 +35,72 @@ body {
     gap: 10px;
 }
 
+.divResult {
+    
+}
+
 .buttonVolts {
     width: 250px;
     height: 50px;
+}
+
+.inputContainers {
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    gap: 10px;
+}
+
+.inputContainers > div {
+    flex: 1;
+    display: flex;
+    min-width: 130px;
+    flex-direction: column;
+    align-items: center;
+}
+
+.textVoltsR {
+    width: 100px;
+    height: 30px;
+    box-sizing: border-box;
+}
+
+.multipleSign {
+    height: 36px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.textVoltsI {
+    width: 100px;
+    height: 30px;
+    box-sizing: border-box;
+}
+
+.calcButtonV {
+    display: block;
+    margin: 15px auto 0;
+    width: 100px;
+    height: 30px;
+}
+
+.divTextResult {
+    min-height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.backButtonV {
+    display: block;
+    margin: 0 auto;
+    width: 200px;
+    position: absolute;
+    bottom: 10%;
+    left: 50%;
+    transform: translate(-50%);
 }
 
 .buttonCurrent {
